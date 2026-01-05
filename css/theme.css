@@ -1,0 +1,59 @@
+:root {
+  --ink: #1e1e1e;
+  --paper: #efe4c8;
+}
+/* 
+* {
+  outline: 1px solid red;
+} */
+
+html,
+body {
+  height: 100%;
+  font-family: "Courier New", monospace;
+  color: var(--ink);
+  background: radial-gradient(circle at top, #f7f1df, var(--paper));
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+main,
+header,
+footer {
+  width: clamp(250px, 60vw, 1100px);
+  margin: auto;
+  padding: 6px;
+}
+main {
+  flex: 1;
+  align-content: start;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.title {
+  text-align: center;
+  letter-spacing: 4px;
+  margin: 6px auto;
+}
+
+.site-header,
+.site-footer {
+  border-radius: 16px;
+  text-align: center;
+}
+
+.site-header {
+  display: flex;
+  justify-content: left;
+  font-size: 1.2rem;
+}
+
+.logo {
+  text-decoration: none;
+  font-weight: bold;
+  color: var(--ink);
+}

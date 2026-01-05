@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Blackhole</title>
+    <link rel="stylesheet" href="../../css/main.css" />
+    <link rel="stylesheet" href="game.css" />
+  </head>
+  <body>
+    <main>
+      <h1 class="title">Black-Hole</h1>
+      <dialog id="rulesDialog">
+        <h2>Game Rules</h2>
+        <ul>
+          <li>Board is a pyramid of 21 circles.</li>
+          <li>Each player place numbers 1–10, alternatively.</li>
+          <li>One circle remains empty — Blackhole.</li>
+          <li>Score : Sum of player's numbers adjacent to Blackhole.</li>
+          <li>Player with lower score WINS</li>
+        </ul>
+        <button id="closeRules">Close</button>
+      </dialog>
+
+      <div class="control-bar">
+        <button id="play">Play</button>
+        <div class="status hide">
+          <div class="player red" id="player1">
+            <span class="name"></span>
+            <span class="score">–</span>
+          </div>
+
+          <div class="player center" id="turnStatus">
+            <span class="name">Next Turn</span>
+            <span class="score">Human</span>
+          </div>
+
+          <div class="player blue" id="player2">
+            <span class="name"></span>
+            <span class="score">–</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="undo" title="Undo" aria-label="Undo" hidden>↶</button>
+          <button id="restart" title="Restart" aria-label="Restart">↻</button>
+          <button id="showRules" title="Rules" aria-label="Rules">?</button>
+        </div>
+      </div>
+
+      <div class="board" id="board">
+        <svg id="lines" class="debug"></svg>
+        <div id="pyramid"></div>
+      </div>
+    </main>
+    <script src="../../scripts/layout.js"></script>
+    <script src="./blackhole.js"></script>
+  </body>
+</html>
