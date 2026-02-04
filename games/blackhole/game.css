@@ -14,11 +14,13 @@
   height: 100%;
   pointer-events: none;
 }
+
 .debug rect {
   fill: none;
   stroke: red;
   stroke-width: 1;
 }
+
 #pyramid {
   position: relative;
   z-index: 1;
@@ -56,10 +58,12 @@
     transform: scale(0.95);
   }
 }
+
 .red {
   color: #ff5c5c;
   /* color: #d33; */
 }
+
 .blue {
   color: #5ca9ff;
   /* color: #357edd; */
@@ -100,6 +104,7 @@
   text-align: center;
   min-width: 120px;
 }
+
 .control-bar {
   height: 3rem;
   display: flex;
@@ -124,6 +129,7 @@ button {
     background: rgba(200, 200, 200, 0.45);
   }
 }
+
 .actions {
   display: flex;
   gap: 8px;
@@ -138,6 +144,7 @@ button {
     vertical-align: middle;
   }
 }
+
 @media (max-width: 520px) {
   .control-bar {
     flex-direction: column;
@@ -153,15 +160,10 @@ button {
   display: none;
 }
 
-dialog {
-  border-radius: 16px;
-  padding: 20px;
-  max-width: 320px;
-  background-color: var(--paper);
-}
 ul {
   padding-left: 1rem;
 }
+
 #play {
   flex: 1;
 }

@@ -208,7 +208,7 @@ document.getElementById("restart").onclick = () => location.reload();
 const dialog = document.getElementById("rulesDialog");
 
 document.getElementById("showRules").onclick = () => dialog.showModal();
-document.getElementById("closeRules").onclick = () => dialog.close();
+dialog.querySelector(".close").onclick = () => dialog.close();
 
 // Init
 buildPyramid(PYRAMID_ROWS);
